@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>io.github.NikitaSemenov269</groupId>
-    <artifactId>Semenov_Nikita_Java</artifactId>
+    <artifactId>Vacation_calculator</artifactId>
     <version>1.0-SNAPSHOT</version>
 
     <parent>
@@ -16,9 +16,9 @@
     </parent>
 
     <properties>
-        <java.version>20</java.version>
-        <maven.compiler.source>20</maven.compiler.source>
-        <maven.compiler.target>20</maven.compiler.target>
+        <java.version>11</java.version>
+        <maven.compiler.source>11</maven.compiler.source>
+        <maven.compiler.target>11</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <lombok.version>1.18.38</lombok.version>
     </properties>

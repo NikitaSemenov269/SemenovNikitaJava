@@ -11,7 +11,7 @@ import java.time.LocalDate;
 
 @Slf4j
 @Service
-public class ServiceCalculateImpl implements ServiceCalculate {
+public class ServiceCalculatorImpl implements ServiceCalculator {
     // Фиксированное расчетное число календарных дней за 12 месяцев.
     private static final BigDecimal AVERAGE_YEARLY_DAYS = new BigDecimal("351.60");
     // Библиотека с производственными календарями и поддержкой региона.

@@ -18,7 +18,7 @@ import java.time.LocalDate;
 @RestController
 @RequiredArgsConstructor
 public class Controller {
-    private final ServiceCalculate serviceCalculator;
+    private final ServiceCalculator serviceCalculator;
 
     @GetMapping("/calculate")
     public ResponseEntity<Double> calculateVacationPay(

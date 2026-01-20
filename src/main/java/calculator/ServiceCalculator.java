@@ -6,7 +6,7 @@ import java.math.BigDecimal;
 import java.time.LocalDate;
 
 @Component
-public interface ServiceCalculate {
+public interface ServiceCalculator {
     Double calculateVacationPay(BigDecimal avgSalaryLast12Months,
                                     Integer vacationDays,
                                     LocalDate firstDayVacation);
