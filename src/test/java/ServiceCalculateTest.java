@@ -1,4 +1,4 @@
-import calculator.ServiceCalculatorImpl;
+import calculator.ServiceCalculateImpl;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.springframework.boot.test.system.CapturedOutput;
@@ -12,8 +12,8 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 
 @ExtendWith(OutputCaptureExtension.class)
-public class ServiceTest {
-    private final ServiceCalculatorImpl service = new ServiceCalculatorImpl();
+public class ServiceCalculateTest {
+    private final ServiceCalculateImpl service = new ServiceCalculateImpl();
     private final BigDecimal salary = new BigDecimal("100000.00");
 
     @Test
